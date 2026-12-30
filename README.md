@@ -3,8 +3,6 @@ AI Lab practical project 01 by Ali Hadi Rafat. A serverless, Persian (RTL) page 
 
 > **Not a medical diagnosis.** Educational use only.
 
-Live demo: https://aloliny.github.io/arrhythmia-heart/
-
 ## Results
 Random Forest on 4 features: test accuracy 78.0%, AUC 0.857, sensitivity 68.9%. See [MODEL.md](MODEL.md).
 
